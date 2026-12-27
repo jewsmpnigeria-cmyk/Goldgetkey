@@ -1,0 +1,8 @@
+{
+  "name": "script-hub",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4" },
+  "dependencies": { "@supabase/supabase-js": "^2.45.0" }
+}
