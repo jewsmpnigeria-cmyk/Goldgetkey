@@ -3,7 +3,6 @@
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
-  "assets": { "directory": "./public" },
   "triggers": { "crons": ["0 0 * * *"] },
   "observability": { "enabled": true },
   "keep_vars": true

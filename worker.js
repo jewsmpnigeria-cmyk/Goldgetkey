@@ -1,7 +1,7 @@
 // Cloudflare Workers entry point (replaces vercel.json + api/index.js)
-import site from './lib/site.js';
-import script from './api/script.js';
-import cronStats from './api/cron-stats.js';
+import site from './site.js';
+import script from './script.js';
+import cronStats from './cron-stats.js';
 
 const SECURITY = {
   'Strict-Transport-Security': 'max-age=63072000; includeSubDomains; preload',
@@ -28,6 +28,9 @@ async function runNode(fn, request) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname === '/robots.txt') {
+      return new Response(`User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /getkey\n\nSitemap: ${url.origin}/sitemap.xml\n`);
+    }
     let out;
     try {
       if (url.pathname === '/api/script') {
