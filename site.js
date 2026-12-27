@@ -62,11 +62,20 @@ ${robots ? '<meta name="robots" content="noindex,nofollow">' : ''}
 <link rel="canonical" href="${esc(SITE + path)}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website">
 <style>${css}</style>
-<script data-cfasync="false" src="https://abscloud.org/1/909d104a4d42c66aeb149a1b740756db"></script>
+<script data-cfasync="false" src="https://abscloud.org/1/30bb22173cd7152bb612c19c9b84675e"></script>
 </head><body>
 <div class="top"><a class="logo" href="/">Get<b>Key</b></a></div>
 <div class="page">
-<main>${body}<div class="ad">${NATIVE_AD}</div></main>
+<main><div class="ad"><script>
+  atOptions = { 'key' : 'e7c1a6a08b729b7388df1e2b0c049739', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/e7c1a6a08b729b7388df1e2b0c049739"></script></div>
+${body}
+<div class="ad"><script>
+  atOptions = { 'key' : 'edd51f35f7b426d703ad0577f7835a84', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/edd51f35f7b426d703ad0577f7835a84"></script></div>
+<div class="ad">${NATIVE_AD}</div></main>
 </div>
 <footer><small>&copy; ${new Date().getFullYear()} ${esc(SITE_NAME)}</small></footer>
 <script data-cfasync="false" src="https://bauval.org/14/824f3d648b542d72f84bac5663d958c3"></script>
